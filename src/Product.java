@@ -9,7 +9,7 @@ public class Product {
     int id;
     // TODO Task 3: constants
 
-    static final double VAT =0.07;
+    static final double VAT = 0.07;
     static final int LOW_STOCK = 5;
     static final int MAX_STOCK = 500;
 
@@ -37,7 +37,7 @@ public class Product {
     }
 
     double priceWithVat() {
-        return 1 * (1+VAT);                            // TODO Task 3
+        return price * (1 + VAT);                            // TODO Task 3
     }
 
     boolean isLowStock() {
